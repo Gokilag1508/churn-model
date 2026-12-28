@@ -8,3 +8,5 @@ This project builds a machine learning pipeline using the IBM HR Attrition datas
 - Train-test split
 - 5 EDA charts
 - Metric selection (F1 Score)
+
+## Project completed with final prediction pipeline.
